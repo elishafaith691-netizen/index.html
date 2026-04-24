@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Webpage</title>
+
+    <!-- CSS Styling -->
+    <style>
+        /* Tag Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        article {
+            background-color: #ffffff;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+
+        aside {
+            background-color: #ddd;
+            padding: 10px;
+        }
+
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Class Selector */
+        .highlight {
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* ID Selector */
+        #output {
+            margin-top: 10px;
+            color: red;
+        }
+
+        input {
+            padding: 5px;
+            margin-top: 5px;
+        }
+
+        button {
+            padding: 8px;
+            margin-top: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Personal Webpage</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <article>
+        <h2>Student Info</h2>
+        <p id="studentInfo"></p>
+    </article>
+
+    <article>
+        <h2>JavaScript Interaction</h2>
+
+        <!-- Button Function -->
+        <button onclick="showAlert()">Click Me</button>
+
+        <br><br>
+
+        <!-- User Input -->
+        <input type="text" id="userInput" placeholder="Enter something">
+        <button onclick="displayInput()">Submit</button>
+
+        <p id="output"></p>
+
+        <br>
+
+        <!-- Event Handling -->
+        <button onclick="changeText()">Change Content</button>
+        <p id="dynamicText">Original Content</p>
+
+    </article>
+</section>
+
+<aside>
+    <p class="highlight">This is an aside content.</p>
+</aside>
+
+<footer>
+    <p>© 2026 My Website</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    // A. Variables and Output
+    let name = "Elisha Faith Capapas";
+    let course = "BS Information Technology";
+
+    document.getElementById("studentInfo").innerHTML =
+        "Name: " + name + "<br>Course: " + course;
+
+    // B. Button Function
+    function showAlert() {
+        alert("Hello! You clicked the button.");
+    }
+
+    // C. User Input
+    function displayInput() {
+        let input = document.getElementById("userInput").value;
+        document.getElementById("output").innerHTML = "You entered: " + input;
+    }
+
+    // D. Event Handling
+    function changeText() {
+        document.getElementById("dynamicText").innerHTML = "Content Changed!";
+    }
+</script>
+
+<!-- 
+PART IV LINKS (Replace with your actual links)
+
+GitHub Pages: https://yourusername.github.io/
+Neocities: https://yourusername.neocities.org/
+-->
+
+</body>
+</html>
